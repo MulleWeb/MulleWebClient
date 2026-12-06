@@ -22,14 +22,6 @@
          user="MulleWeb";
       },
       {
-         description="📠 Internet-related classes like NSHost and NSURL for mulle-objc";
-         domain="github";
-         name="MulleObjCInetFoundation";
-         repo="MulleObjCInetFoundation";
-         url="https://github.com/MulleWeb/MulleObjCInetFoundation";
-         user="MulleWeb";
-      },
-      {
          description="🌼 JSON support for mulle-objc";
          domain="github";
          name="MulleObjCJSMNFoundation";

@@ -27,21 +27,6 @@
 #import <MulleCurl/MulleCurl.h>   // MulleCurl
 
 // To remove the following dependency (headers and library) completely:
-//   `mulle-sde dependency remove MulleObjCInetFoundation`
-// (Use 96432DD6-5F89-4189-AEFD-87300A0D1BE7 instead of MulleObjCInetFoundation, if there are duplicate entries)
-//
-// You can tweak the following #import with these commands:
-//    remove #import      : `mulle-sde dependency mark MulleObjCInetFoundation no-header`
-//    rename              : `mulle-sde dependency|library set MulleObjCInetFoundation include whatever.h`
-//    reorder             : `mulle-sde dependency move MulleObjCInetFoundation <up|down>`
-//    toggle objc         : `mulle-sde dependency mark MulleObjCInetFoundation [no-]import`
-//    toggle public       : `mulle-sde dependency mark MulleObjCInetFoundation [no-]public`
-//    toggle optional     : `mulle-sde dependency mark MulleObjCInetFoundation [no-]require`
-//    remove for platform : `mulle-sde dependency mark MulleObjCInetFoundation no-platform-<uname>`
-//        (use `mulle-sourcetree-to-c --unames` to list known values)
-#import <MulleObjCInetFoundation/MulleObjCInetFoundation.h>   // MulleObjCInetFoundation
-
-// To remove the following dependency (headers and library) completely:
 //   `mulle-sde dependency remove MulleObjCJSMNFoundation`
 // (Use 826EAAA9-2883-4BB3-B7BA-00AE3E9970FD instead of MulleObjCJSMNFoundation, if there are duplicate entries)
 //

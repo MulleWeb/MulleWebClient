@@ -33,7 +33,7 @@ at this stage.
 
 ## Add
 
-Use [mulle-sde](//github.com/mulle-sde) to add MulleWebClient to your project:
+Use [mulle-sde](https://mulle-sde.github.io/) to add MulleWebClient to your project:
 
 ``` sh
 mulle-sde add github:MulleWeb/MulleWebClient
@@ -43,7 +43,7 @@ mulle-sde add github:MulleWeb/MulleWebClient
 
 ### Install with mulle-sde
 
-Use [mulle-sde](//github.com/mulle-sde) to build and install MulleWebClient and all dependencies:
+Use [mulle-sde](https://mulle-sde.github.io/) to build and install MulleWebClient and all dependencies:
 
 ``` sh
 mulle-sde install --prefix /usr/local \
@@ -57,7 +57,6 @@ Install the requirements:
 | Requirements                                 | Description
 |----------------------------------------------|-----------------------
 | [MulleCurl](https://github.com/MulleWeb/MulleCurl)             | 🥌 HTTP client library for mulle-objc
-| [MulleObjCInetFoundation](https://github.com/MulleWeb/MulleObjCInetFoundation)             | 📠 Internet-related classes like NSHost and NSURL for mulle-objc
 | [MulleObjCJSMNFoundation](https://github.com/MulleWeb/MulleObjCJSMNFoundation)             | 🌼 JSON support for mulle-objc
 | [MulleObjCHTTPFoundation](https://github.com/MulleWeb/MulleObjCHTTPFoundation)             | 🎫 HTTP and HTML utility methods and classes for mulle-objc
 | [mulle-objc-tools](https://github.com/mulle-objc/mulle-objc-tools)             | 📒 Lists mulle-objc runtime information contained in executables.
