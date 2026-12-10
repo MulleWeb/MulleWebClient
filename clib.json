@@ -1,6 +1,6 @@
 {
    "name" : "MulleWebClient",
-   "version" : "0.1.1",
+   "version" : "0.1.2",
    "description" : "🕷  Web client library for mulle-objc",
    "keywords" : [],
    "license" : "BSD-3-Clause",
@@ -32,7 +32,6 @@
    ],
    "dependencies" : {
       "MulleWeb/MulleCurl": "*",
-      "MulleWeb/MulleObjCInetFoundation": "*",
       "MulleWeb/MulleObjCJSMNFoundation": "*",
       "MulleWeb/MulleObjCHTTPFoundation": "*",
       "mulle-objc/mulle-objc-tools": "*"

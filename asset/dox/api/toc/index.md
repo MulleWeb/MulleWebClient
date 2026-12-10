@@ -58,7 +58,7 @@ imports all four category headers:
 #### Version
 
 ```c
-#define MULLE_WEB_CLIENT_VERSION  ((0UL << 20) | (1 << 8) | 1)
+#define MULLE_WEB_CLIENT_VERSION  ((0UL << 20) | (1 << 8) | 2)
 ```
 
 ```c
@@ -431,7 +431,6 @@ Direct `mulle-sde` dependencies (from `.mulle/etc/sourcetree/config`):
 
 - `MulleCurl` — the underlying HTTP client engine whose categories make up most
   of the public API. Core runtime dependency.
-- `MulleObjCInetFoundation` — Internet classes (e.g. `NSURL`) for mulle-objc.
 - `MulleObjCJSMNFoundation` — JSON support (provides `MulleJSMNParser`).
 - `MulleObjCHTTPFoundation` — HTTP/HTML utility classes (provides
   `MulleHTTPHeaderParser` and `MulleHTTPContentTypeKey`).
