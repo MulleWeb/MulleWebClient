@@ -138,16 +138,16 @@ endif()
 
 
 #
-# Generated from sourcetree: 826EAAA9-2883-4BB3-B7BA-00AE3E9970FD;MulleObjCJSMNFoundation;no-singlephase;
+# Generated from sourcetree: 826EAAA9-2883-4BB3-B7BA-00AE3E9970FD;MulleObjCJSMNFoundation;no-singlephase;MulleWebFoundation,MulleObjCJSMNFoundation
 # Disable with : `mulle-sourcetree mark MulleObjCJSMNFoundation no-link`
 # Disable for this platform: `mulle-sourcetree mark MulleObjCJSMNFoundation no-cmake-platform-${MULLE_UNAME}`
 # Disable for a sdk: `mulle-sourcetree mark MulleObjCJSMNFoundation no-cmake-sdk-<name>`
 #
 if( COLLECT_ALL_LOAD_DEPENDENCY_LIBRARIES_AS_NAMES)
-   list( APPEND ALL_LOAD_DEPENDENCY_LIBRARIES "MulleObjCJSMNFoundation")
+   list( APPEND ALL_LOAD_DEPENDENCY_LIBRARIES "MulleWebFoundation")
 else()
    if( NOT MULLE_OBJC_JSMN_FOUNDATION_LIBRARY)
-      foreach( _TMP_MULLE_OBJC_JSMN_FOUNDATION_LIBRARY_TARGET MulleObjCJSMNFoundation)
+      foreach( _TMP_MULLE_OBJC_JSMN_FOUNDATION_LIBRARY_TARGET MulleWebFoundation MulleObjCJSMNFoundation)
          if( TARGET ${_TMP_MULLE_OBJC_JSMN_FOUNDATION_LIBRARY_TARGET})
             set( MULLE_OBJC_JSMN_FOUNDATION_LIBRARY ${_TMP_MULLE_OBJC_JSMN_FOUNDATION_LIBRARY_TARGET})
             break()
@@ -155,6 +155,11 @@ else()
       endforeach()
       if( NOT MULLE_OBJC_JSMN_FOUNDATION_LIBRARY)
          find_library( MULLE_OBJC_JSMN_FOUNDATION_LIBRARY NAMES
+            ${MULLE_PREFERRED_LIBRARY_PREFIX}MulleWebFoundation${CMAKE_DEBUG_POSTFIX}${MULLE_PREFERRED_LIBRARY_SUFFIX}
+            ${MULLE_PREFERRED_LIBRARY_PREFIX}MulleWebFoundation${MULLE_PREFERRED_LIBRARY_SUFFIX}
+            ${MULLE_FALLBACK_LIBRARY_PREFIX}MulleWebFoundation${CMAKE_DEBUG_POSTFIX}${MULLE_FALLBACK_LIBRARY_SUFFIX}
+            ${MULLE_FALLBACK_LIBRARY_PREFIX}MulleWebFoundation${MULLE_FALLBACK_LIBRARY_SUFFIX}
+            MulleWebFoundation
             ${MULLE_PREFERRED_LIBRARY_PREFIX}MulleObjCJSMNFoundation${CMAKE_DEBUG_POSTFIX}${MULLE_PREFERRED_LIBRARY_SUFFIX}
             ${MULLE_PREFERRED_LIBRARY_PREFIX}MulleObjCJSMNFoundation${MULLE_PREFERRED_LIBRARY_SUFFIX}
             ${MULLE_FALLBACK_LIBRARY_PREFIX}MulleObjCJSMNFoundation${CMAKE_DEBUG_POSTFIX}${MULLE_FALLBACK_LIBRARY_SUFFIX}
@@ -164,6 +169,11 @@ else()
          )
          if( NOT MULLE_OBJC_JSMN_FOUNDATION_LIBRARY AND NOT DEPENDENCY_IGNORE_SYSTEM_LIBRARIES)
             find_library( MULLE_OBJC_JSMN_FOUNDATION_LIBRARY NAMES
+               ${MULLE_PREFERRED_LIBRARY_PREFIX}MulleWebFoundation${CMAKE_DEBUG_POSTFIX}${MULLE_PREFERRED_LIBRARY_SUFFIX}
+               ${MULLE_PREFERRED_LIBRARY_PREFIX}MulleWebFoundation${MULLE_PREFERRED_LIBRARY_SUFFIX}
+               ${MULLE_FALLBACK_LIBRARY_PREFIX}MulleWebFoundation${CMAKE_DEBUG_POSTFIX}${MULLE_FALLBACK_LIBRARY_SUFFIX}
+               ${MULLE_FALLBACK_LIBRARY_PREFIX}MulleWebFoundation${MULLE_FALLBACK_LIBRARY_SUFFIX}
+               MulleWebFoundation
                ${MULLE_PREFERRED_LIBRARY_PREFIX}MulleObjCJSMNFoundation${CMAKE_DEBUG_POSTFIX}${MULLE_PREFERRED_LIBRARY_SUFFIX}
                ${MULLE_PREFERRED_LIBRARY_PREFIX}MulleObjCJSMNFoundation${MULLE_PREFERRED_LIBRARY_SUFFIX}
                ${MULLE_FALLBACK_LIBRARY_PREFIX}MulleObjCJSMNFoundation${CMAKE_DEBUG_POSTFIX}${MULLE_FALLBACK_LIBRARY_SUFFIX}
@@ -195,7 +205,7 @@ else()
          # Search for "Definitions.cmake" and "DependenciesAndLibraries.cmake" to include.
          # Disable with: `mulle-sourcetree mark MulleObjCJSMNFoundation no-cmake-dependency`
          #
-         foreach( _TMP_MULLE_OBJC_JSMN_FOUNDATION_NAME "MulleObjCJSMNFoundation")
+         foreach( _TMP_MULLE_OBJC_JSMN_FOUNDATION_NAME "MulleWebFoundation" "MulleObjCJSMNFoundation")
             set( _TMP_MULLE_OBJC_JSMN_FOUNDATION_DIR "${_TMP_MULLE_OBJC_JSMN_FOUNDATION_ROOT}/include/${_TMP_MULLE_OBJC_JSMN_FOUNDATION_NAME}/cmake")
             # use explicit path to avoid "surprises"
             if( IS_DIRECTORY "${_TMP_MULLE_OBJC_JSMN_FOUNDATION_DIR}")
@@ -229,7 +239,7 @@ else()
          # Disable with: `mulle-sourcetree mark MulleObjCJSMNFoundation no-cmake-loader`
          #
          if( NOT NO_INHERIT_OBJC_DEPS)
-            foreach( _TMP_MULLE_OBJC_JSMN_FOUNDATION_NAME "MulleObjCJSMNFoundation")
+            foreach( _TMP_MULLE_OBJC_JSMN_FOUNDATION_NAME "MulleWebFoundation" "MulleObjCJSMNFoundation")
                set( _TMP_MULLE_OBJC_JSMN_FOUNDATION_FILE "${_TMP_MULLE_OBJC_JSMN_FOUNDATION_ROOT}/include/${_TMP_MULLE_OBJC_JSMN_FOUNDATION_NAME}/MulleObjCDeps+${_TMP_MULLE_OBJC_JSMN_FOUNDATION_NAME}.h")
                if( EXISTS "${_TMP_MULLE_OBJC_JSMN_FOUNDATION_FILE}")
                   list( APPEND INHERITED_OBJC_DEPS ${_TMP_MULLE_OBJC_JSMN_FOUNDATION_FILE})
@@ -239,7 +249,12 @@ else()
          endif()
    else()
       # Disable with: `mulle-sourcetree mark MulleObjCJSMNFoundation no-require-link`
-      message( SEND_ERROR "MULLE_OBJC_JSMN_FOUNDATION_LIBRARY was not found in ${MULLE_PREFERRED_LIBRARY_PREFIX}MulleObjCJSMNFoundation${CMAKE_DEBUG_POSTFIX}${MULLE_PREFERRED_LIBRARY_SUFFIX}
+      message( SEND_ERROR "MULLE_OBJC_JSMN_FOUNDATION_LIBRARY was not found in ${MULLE_PREFERRED_LIBRARY_PREFIX}MulleWebFoundation${CMAKE_DEBUG_POSTFIX}${MULLE_PREFERRED_LIBRARY_SUFFIX}
+${MULLE_PREFERRED_LIBRARY_PREFIX}MulleWebFoundation${MULLE_PREFERRED_LIBRARY_SUFFIX}
+${MULLE_FALLBACK_LIBRARY_PREFIX}MulleWebFoundation${CMAKE_DEBUG_POSTFIX}${MULLE_FALLBACK_LIBRARY_SUFFIX}
+${MULLE_FALLBACK_LIBRARY_PREFIX}MulleWebFoundation${MULLE_FALLBACK_LIBRARY_SUFFIX}
+MulleWebFoundation
+${MULLE_PREFERRED_LIBRARY_PREFIX}MulleObjCJSMNFoundation${CMAKE_DEBUG_POSTFIX}${MULLE_PREFERRED_LIBRARY_SUFFIX}
 ${MULLE_PREFERRED_LIBRARY_PREFIX}MulleObjCJSMNFoundation${MULLE_PREFERRED_LIBRARY_SUFFIX}
 ${MULLE_FALLBACK_LIBRARY_PREFIX}MulleObjCJSMNFoundation${CMAKE_DEBUG_POSTFIX}${MULLE_FALLBACK_LIBRARY_SUFFIX}
 ${MULLE_FALLBACK_LIBRARY_PREFIX}MulleObjCJSMNFoundation${MULLE_FALLBACK_LIBRARY_SUFFIX}
@@ -249,16 +264,16 @@ endif()
 
 
 #
-# Generated from sourcetree: 3d1dad4d-4759-4c1c-9349-ee9751b64f9c;MulleObjCHTTPFoundation;no-singlephase;
+# Generated from sourcetree: 3d1dad4d-4759-4c1c-9349-ee9751b64f9c;MulleObjCHTTPFoundation;no-singlephase;MulleWebFoundation,MulleObjCHTTPFoundation
 # Disable with : `mulle-sourcetree mark MulleObjCHTTPFoundation no-link`
 # Disable for this platform: `mulle-sourcetree mark MulleObjCHTTPFoundation no-cmake-platform-${MULLE_UNAME}`
 # Disable for a sdk: `mulle-sourcetree mark MulleObjCHTTPFoundation no-cmake-sdk-<name>`
 #
 if( COLLECT_ALL_LOAD_DEPENDENCY_LIBRARIES_AS_NAMES)
-   list( APPEND ALL_LOAD_DEPENDENCY_LIBRARIES "MulleObjCHTTPFoundation")
+   list( APPEND ALL_LOAD_DEPENDENCY_LIBRARIES "MulleWebFoundation")
 else()
    if( NOT MULLE_OBJC_HTTP_FOUNDATION_LIBRARY)
-      foreach( _TMP_MULLE_OBJC_HTTP_FOUNDATION_LIBRARY_TARGET MulleObjCHTTPFoundation)
+      foreach( _TMP_MULLE_OBJC_HTTP_FOUNDATION_LIBRARY_TARGET MulleWebFoundation MulleObjCHTTPFoundation)
          if( TARGET ${_TMP_MULLE_OBJC_HTTP_FOUNDATION_LIBRARY_TARGET})
             set( MULLE_OBJC_HTTP_FOUNDATION_LIBRARY ${_TMP_MULLE_OBJC_HTTP_FOUNDATION_LIBRARY_TARGET})
             break()
@@ -266,6 +281,11 @@ else()
       endforeach()
       if( NOT MULLE_OBJC_HTTP_FOUNDATION_LIBRARY)
          find_library( MULLE_OBJC_HTTP_FOUNDATION_LIBRARY NAMES
+            ${MULLE_PREFERRED_LIBRARY_PREFIX}MulleWebFoundation${CMAKE_DEBUG_POSTFIX}${MULLE_PREFERRED_LIBRARY_SUFFIX}
+            ${MULLE_PREFERRED_LIBRARY_PREFIX}MulleWebFoundation${MULLE_PREFERRED_LIBRARY_SUFFIX}
+            ${MULLE_FALLBACK_LIBRARY_PREFIX}MulleWebFoundation${CMAKE_DEBUG_POSTFIX}${MULLE_FALLBACK_LIBRARY_SUFFIX}
+            ${MULLE_FALLBACK_LIBRARY_PREFIX}MulleWebFoundation${MULLE_FALLBACK_LIBRARY_SUFFIX}
+            MulleWebFoundation
             ${MULLE_PREFERRED_LIBRARY_PREFIX}MulleObjCHTTPFoundation${CMAKE_DEBUG_POSTFIX}${MULLE_PREFERRED_LIBRARY_SUFFIX}
             ${MULLE_PREFERRED_LIBRARY_PREFIX}MulleObjCHTTPFoundation${MULLE_PREFERRED_LIBRARY_SUFFIX}
             ${MULLE_FALLBACK_LIBRARY_PREFIX}MulleObjCHTTPFoundation${CMAKE_DEBUG_POSTFIX}${MULLE_FALLBACK_LIBRARY_SUFFIX}
@@ -275,6 +295,11 @@ else()
          )
          if( NOT MULLE_OBJC_HTTP_FOUNDATION_LIBRARY AND NOT DEPENDENCY_IGNORE_SYSTEM_LIBRARIES)
             find_library( MULLE_OBJC_HTTP_FOUNDATION_LIBRARY NAMES
+               ${MULLE_PREFERRED_LIBRARY_PREFIX}MulleWebFoundation${CMAKE_DEBUG_POSTFIX}${MULLE_PREFERRED_LIBRARY_SUFFIX}
+               ${MULLE_PREFERRED_LIBRARY_PREFIX}MulleWebFoundation${MULLE_PREFERRED_LIBRARY_SUFFIX}
+               ${MULLE_FALLBACK_LIBRARY_PREFIX}MulleWebFoundation${CMAKE_DEBUG_POSTFIX}${MULLE_FALLBACK_LIBRARY_SUFFIX}
+               ${MULLE_FALLBACK_LIBRARY_PREFIX}MulleWebFoundation${MULLE_FALLBACK_LIBRARY_SUFFIX}
+               MulleWebFoundation
                ${MULLE_PREFERRED_LIBRARY_PREFIX}MulleObjCHTTPFoundation${CMAKE_DEBUG_POSTFIX}${MULLE_PREFERRED_LIBRARY_SUFFIX}
                ${MULLE_PREFERRED_LIBRARY_PREFIX}MulleObjCHTTPFoundation${MULLE_PREFERRED_LIBRARY_SUFFIX}
                ${MULLE_FALLBACK_LIBRARY_PREFIX}MulleObjCHTTPFoundation${CMAKE_DEBUG_POSTFIX}${MULLE_FALLBACK_LIBRARY_SUFFIX}
@@ -306,7 +331,7 @@ else()
          # Search for "Definitions.cmake" and "DependenciesAndLibraries.cmake" to include.
          # Disable with: `mulle-sourcetree mark MulleObjCHTTPFoundation no-cmake-dependency`
          #
-         foreach( _TMP_MULLE_OBJC_HTTP_FOUNDATION_NAME "MulleObjCHTTPFoundation")
+         foreach( _TMP_MULLE_OBJC_HTTP_FOUNDATION_NAME "MulleWebFoundation" "MulleObjCHTTPFoundation")
             set( _TMP_MULLE_OBJC_HTTP_FOUNDATION_DIR "${_TMP_MULLE_OBJC_HTTP_FOUNDATION_ROOT}/include/${_TMP_MULLE_OBJC_HTTP_FOUNDATION_NAME}/cmake")
             # use explicit path to avoid "surprises"
             if( IS_DIRECTORY "${_TMP_MULLE_OBJC_HTTP_FOUNDATION_DIR}")
@@ -340,7 +365,7 @@ else()
          # Disable with: `mulle-sourcetree mark MulleObjCHTTPFoundation no-cmake-loader`
          #
          if( NOT NO_INHERIT_OBJC_DEPS)
-            foreach( _TMP_MULLE_OBJC_HTTP_FOUNDATION_NAME "MulleObjCHTTPFoundation")
+            foreach( _TMP_MULLE_OBJC_HTTP_FOUNDATION_NAME "MulleWebFoundation" "MulleObjCHTTPFoundation")
                set( _TMP_MULLE_OBJC_HTTP_FOUNDATION_FILE "${_TMP_MULLE_OBJC_HTTP_FOUNDATION_ROOT}/include/${_TMP_MULLE_OBJC_HTTP_FOUNDATION_NAME}/MulleObjCDeps+${_TMP_MULLE_OBJC_HTTP_FOUNDATION_NAME}.h")
                if( EXISTS "${_TMP_MULLE_OBJC_HTTP_FOUNDATION_FILE}")
                   list( APPEND INHERITED_OBJC_DEPS ${_TMP_MULLE_OBJC_HTTP_FOUNDATION_FILE})
@@ -350,7 +375,12 @@ else()
          endif()
    else()
       # Disable with: `mulle-sourcetree mark MulleObjCHTTPFoundation no-require-link`
-      message( SEND_ERROR "MULLE_OBJC_HTTP_FOUNDATION_LIBRARY was not found in ${MULLE_PREFERRED_LIBRARY_PREFIX}MulleObjCHTTPFoundation${CMAKE_DEBUG_POSTFIX}${MULLE_PREFERRED_LIBRARY_SUFFIX}
+      message( SEND_ERROR "MULLE_OBJC_HTTP_FOUNDATION_LIBRARY was not found in ${MULLE_PREFERRED_LIBRARY_PREFIX}MulleWebFoundation${CMAKE_DEBUG_POSTFIX}${MULLE_PREFERRED_LIBRARY_SUFFIX}
+${MULLE_PREFERRED_LIBRARY_PREFIX}MulleWebFoundation${MULLE_PREFERRED_LIBRARY_SUFFIX}
+${MULLE_FALLBACK_LIBRARY_PREFIX}MulleWebFoundation${CMAKE_DEBUG_POSTFIX}${MULLE_FALLBACK_LIBRARY_SUFFIX}
+${MULLE_FALLBACK_LIBRARY_PREFIX}MulleWebFoundation${MULLE_FALLBACK_LIBRARY_SUFFIX}
+MulleWebFoundation
+${MULLE_PREFERRED_LIBRARY_PREFIX}MulleObjCHTTPFoundation${CMAKE_DEBUG_POSTFIX}${MULLE_PREFERRED_LIBRARY_SUFFIX}
 ${MULLE_PREFERRED_LIBRARY_PREFIX}MulleObjCHTTPFoundation${MULLE_PREFERRED_LIBRARY_SUFFIX}
 ${MULLE_FALLBACK_LIBRARY_PREFIX}MulleObjCHTTPFoundation${CMAKE_DEBUG_POSTFIX}${MULLE_FALLBACK_LIBRARY_SUFFIX}
 ${MULLE_FALLBACK_LIBRARY_PREFIX}MulleObjCHTTPFoundation${MULLE_FALLBACK_LIBRARY_SUFFIX}
