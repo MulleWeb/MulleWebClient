@@ -8,7 +8,6 @@
       name="MulleWebClient";
       user="MulleWeb";
       repo="MulleWebClient";
-      version="0.1.2";
       homepage="https://github.com/MulleWeb/MulleWebClient";
       license="BSD-3-Clause";
    };
