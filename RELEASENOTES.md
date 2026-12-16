@@ -2,6 +2,11 @@
 
 
 
+
+
+
+
+
 * MulleObjCInetFoundation is no longer a required dependency of MulleWebClient
 * removed the MulleObjCInetFoundation compile-time version check, so builds no longer fail when that library is absent or out of range
 
